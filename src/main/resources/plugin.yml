@@ -1,0 +1,10 @@
+name: Aqua
+version: '${version}'
+main: dev.aqua.AquaPlugin
+api-version: '26.3'
+author: Aqua
+description: Custom fishing, a click-timing minigame, and a persistent fish collection.
+commands:
+  aqua:
+    description: Opens the Aqua menu.
+    usage: /aqua
